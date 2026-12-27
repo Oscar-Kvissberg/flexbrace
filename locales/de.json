@@ -14,7 +14,7 @@
     "email_signup": {
       "label": "E-Mail",
       "placeholder": "E-Mail-Adresse",
-      "success": "Danke für deine Anmeldung!"
+      "success": "Danke für Ihre Anmeldung!"
     },
     "filter": "Filtern",
     "payment_methods": "Zahlungsmethoden",
@@ -23,7 +23,7 @@
       "email": "E-Mail-Adresse",
       "phone": "Telefonnummer",
       "comment": "Kommentar",
-      "post_success": "Danke, dass du uns kontaktiert hast. Wir werden uns so schnell wie möglich bei dir melden.",
+      "post_success": "Danke, dass Sie uns kontaktiert haben. Wir werden uns so schnell wie möglich bei Ihnen melden.",
       "error_heading": "Bitte passe Folgendes an:"
     },
     "slider_label": "Slider"
@@ -90,11 +90,11 @@
     "add_to_cart": "In den Warenkorb legen",
     "clear_all": "Alle löschen",
     "remove": "Entfernen",
-    "view_in_your_space": "In deinem Raum ansehen",
+    "view_in_your_space": "In Ihrem Raum ansehen",
     "show_filters": "Filtern",
     "clear": "Löschen",
     "continue_shopping": "Weiter einkaufen",
-    "log_in_html": "Hast du ein Konto? <a href=\"{{ link }}\">Logge dich ein</a>, damit es beim Checkout schneller geht.",
+    "log_in_html": "Haben Sie ein Konto? <a href=\"{{ link }}\">Loggen Sie sich ein</a>, damit es beim Checkout schneller geht.",
     "see_items": {
       "one": "{{ count }} Artikel anzeigen",
       "other": "{{ count }} Artikel ansehen"
@@ -135,7 +135,7 @@
     "localization_region_and_language": "Region und Sprache",
     "no_results_found": "Keine Ergebnisse gefunden",
     "cart_total": "Gesamtbetrag im Warenkorb",
-    "your_cart_is_empty": "Dein Warenkorb ist leer",
+    "your_cart_is_empty": "Ihr Warenkorb ist leer",
     "product_image": "Produktbild",
     "product_information": "Produktinformationen",
     "quantity": "Anzahl",
@@ -238,7 +238,7 @@
       "other": "{{ count }} übrig"
     },
     "powered_by": "Dieser Shop wird unterstützt werden von",
-    "store_owner_link_html": "Bist du der Shop-Inhaber? <a href=\"{{ link }}\">Hier einloggen</a>",
+    "store_owner_link_html": "Sind Sie der Shop-Inhaber? <a href=\"{{ link }}\">Hier einloggen</a>",
     "shipping_discount_error": "Versandrabatte werden beim Checkout angezeigt, nachdem die Adresse hinzugefügt wurde",
     "discount_code_error": "Rabattcode kann nicht auf den Warenkorb angewendet werden",
     "recipient_form_send_to": "Senden an",
@@ -273,13 +273,13 @@
     "product_subtotal": "Produktzwischensumme",
     "quantity_per_item": "/Stk.",
     "remove_all": "Alle entfernen",
-    "remove_all_items_confirmation": "Alle {{ count }} Artikel aus deinem Warenkorb entfernen?",
+    "remove_all_items_confirmation": "Alle {{ count }} Artikel aus Ihrem Warenkorb entfernen?",
     "remove_one_item_confirmation": "1 Artikel aus dem Warenkorb entfernen?",
     "total_items": "Artikel gesamt",
     "variant": "Variante",
     "variant_total": "Varianten insgesamt",
     "view_cart": "Warenkorb ansehen",
-    "your_cart": "Dein Warenkorb",
+    "your_cart": "Ihr Warenkorb",
     "items_added_to_cart": {
       "one": "1 Artikel zum Warenkorb hinzugefügt",
       "other": "{{ count }} Artikel zum Warenkorb hinzugefügt"
@@ -290,8 +290,8 @@
   "gift_cards": {
     "issued": {
       "how_to_use_gift_card": "Verwende diesen Geschenkgutscheincode online oder verwende den QR-Code im Shop",
-      "title": "Hier ist dein {{ value }}-Gutschein für {{ shop }}!",
-      "subtext": "Dein Gutschein",
+      "title": "Hier ist Ihr {{ value }}-Gutschein für {{ shop }}!",
+      "subtext": "Ihr Gutschein",
       "shop_link": "Onlineshop besuchen",
       "add_to_apple_wallet": "Zu Apple Wallet hinzufügen",
       "qr_image_alt": "QR-Code – Scannen, um Gutschein einzulösen",
@@ -419,7 +419,7 @@
         "withdrawal": "Kauf widerrufen"
       },
       "social": {
-        "heading": "Social Media"
+        "heading": "Soziale Medien"
       },
       "contact": {
         "heading": "Kontakt",
@@ -437,7 +437,7 @@
         "text": "Entwickelt von einem legitimierten Orthopädieingenieur / CPO Certified Prosthetist Orthotist mit über 50 Jahren Erfahrung in der Orthopädietechnik. Flexbrace® unterstützt Anwender seit 2001."
       },
       "who": {
-        "heading": "Wer wir sind",
+        "heading": "Wer sind wir",
         "p1": "Wir sind Flexbrace – ein Anbieter von Fußheberorthesen. Hinter dem Produkt steht Lars Falkenman, legitimierter Orthopädieingenieur / CPO Certified Prosthetist Orthotist mit über 50 Jahren Erfahrung in der Orthopädietechnik (seit 1975). Flexbrace® unterstützt Anwender seit 2001: eine leichte, dezente und individuell angepasste Orthese für alle, die einen besseren Fußhub und ein sichereres Gehen benötigen.",
         "p2": "Unser Fokus ist einfach: mehr Bewegungsfreiheit, ein geringeres Stolperrisiko und eine Orthese, die sich im Alltag tragen lässt."
       },
@@ -458,7 +458,7 @@
       "mission_label": "Mission:",
       "mission": "Eine leichte, dezente und funktionale Fußheberorthese anzubieten – entwickelt aus realen Patientenbedürfnissen –, bei der Halt, Komfort und individuelle Anpassung Hand in Hand gehen.",
       "what": {
-        "heading": "Was wir tun",
+        "heading": "Was tun wir",
         "p1": "Wir machen Flexbrace® für alle zugänglich, die bei Fallfuß Unterstützung benötigen: eine Knöchel-Fuß-Orthese, die den Vorfuß anhebt, das Sprunggelenk stabilisiert und ein natürlicheres Gangbild unterstützt. Das Produkt wurde in Europa entwickelt, wird in Italien gefertigt und ist so gestaltet, dass es in handelsübliche Schuhe passt.",
         "p2": "Wir setzen auf klare Produktinformationen, die passende Anpassung und einen verständlichen Weg vom Bedarf zur Lösung – damit mehr Menschen Zugang zu dem Unterschied erhalten, den Lars einst auf dem Markt vermisste."
       },
@@ -583,7 +583,7 @@
         },
         "q3": {
           "question": "Kann ich sie den ganzen Tag tragen?",
-          "answer": "Viele Anwender tragen Flexbrace den größten Teil des Tages. Beginnen Sie schrittweise und stellen Sie die Bänder so ein, dass der Halt stabil ist, ohne zu drücken."
+          "answer": "Viele Anwender tragen Flexbrace den größten Teil des Tages. Beginnen Sie schrittweise und stellen Sie das Band so ein, dass der Halt stabil ist, ohne zu drücken."
         },
         "q4": {
           "question": "Wie funktionieren Größe und Maße?",
