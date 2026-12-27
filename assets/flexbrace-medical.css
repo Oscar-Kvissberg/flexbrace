@@ -3536,3 +3536,30 @@ main[data-template='index'] [id$='__section_6MeQMy'] .custom-section-content {
     align-items: stretch;
   }
 }
+
+/* Mobile hero: photo on top, cropped to the brace, copy below on navy */
+@media (max-width: 749px) {
+  main[data-template='index'] [id$='__hero_jVaWmY'] .hero {
+    --fb-hero-photo: clamp(220px, 62vw, 400px);
+
+    min-height: 0;
+    background: rgb(7 28 48);
+  }
+
+  main[data-template='index'] [id$='__hero_jVaWmY'] .hero__media-grid {
+    inset: 0 0 auto;
+    height: var(--fb-hero-photo);
+  }
+
+  main[data-template='index'] [id$='__hero_jVaWmY'] .hero__media-grid img {
+    object-position: 82% center;
+  }
+
+  main[data-template='index'] [id$='__hero_jVaWmY'] .hero__media-grid .overlay {
+    background: linear-gradient(0deg, rgb(7 28 48) 0%, rgb(7 28 48 / 0%) 26%) !important;
+  }
+
+  main[data-template='index'] [id$='__hero_jVaWmY'] .hero__content-wrapper {
+    padding-block: calc(var(--fb-hero-photo) + 4px) 28px;
+  }
+}
